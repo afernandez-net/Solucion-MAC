@@ -1,0 +1,740 @@
+@{
+    Layout = null;
+    ViewData["Title"] = "ISTP";
+}
+
+<!DOCTYPE html>
+<html >
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Manuel Arevalo Caceres</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <environment names="Development">
+        <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.css" />
+        <link rel="stylesheet" href="~/lib/font-awesome/css/font-awesome.css" />
+        <link rel="stylesheet" href="~/css/animate.css" />
+        <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+    </environment>
+    <environment names="Staging,Production">
+        <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="~/lib/font-awesome/css/font-awesome.min.css" />
+        <link rel="stylesheet" href="~/css/animate.css" />
+        <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+    </environment>
+
+</head>
+
+<body id="page-top" class="landing-page">
+    <div class="navbar-wrapper">
+        <nav class="navbar navbar-default navbar-fixed-top navbar-expand-md" role="navigation">
+            <div class="container">
+                <a class="navbar-brand" href="@Url.Action("Dashboard_1", "Dashboards")">ESTUDIANTES</a>
+                <div class="navbar-header page-scroll">
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse justify-content-end" id="navbar">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a class="nav-link page-scroll" href="#page-top">Inicio</a></li>
+                        <li><a class="nav-link page-scroll" href="#features">Ventajas</a></li>
+                        <li><a class="nav-link page-scroll" href="#team">Docentes</a></li>
+                        <li><a class="nav-link page-scroll" href="#testimonials">Testimonios</a></li>
+                        <li><a class="nav-link page-scroll" href="#pricing">Carreras</a></li>
+                        <li><a class="nav-link page-scroll" href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <div id="inSlider" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#inSlider" data-slide-to="0" class="active"></li>
+            <li data-target="#inSlider" data-slide-to="1"></li>
+            <li data-target="#inSlider" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner" role="listbox">
+            <div class="carousel-item active">
+                <div class="container">
+                    <div class="carousel-caption">
+                        <h1>
+                            Desarrollo de<br />
+                            Sistemas de<br />
+                            Información.
+                        </h1>
+                        <p>Forma profesionales en diseño, desarrollo y gestión eficiente de sistemas de información organizacionales.</p>
+                        <p>
+                            <a class="btn btn-lg btn-primary" href="#" role="button">CONTINUAR</a>
+                            <a class="caption-link" href="#" role="button">ISTP MAC</a>
+                        </p>
+                    </div>
+                    <div class="carousel-image wow zoomIn">
+                        <img src="~/Images/landing/laptop.png" alt="laptop" />
+                    </div>
+                </div>
+                <!-- Set background for slide in css -->
+                <div class="header-back one"></div>
+
+            </div>
+            <div class="carousel-item">
+                <div class="container">
+                    <div class="carousel-caption blank">
+                        <h1>Enfermería <br /> Técnica.</h1>
+                        <p>Forma profesionales técnicos en cuidado integral de la salud, promoviendo prevención, asistencia y recuperación.</p>
+                        <p><a class="btn btn-lg btn-primary" href="#" role="button">CONTINUAR</a></p>
+                    </div>
+                </div>
+                <!-- Set background for slide in css -->
+                <div class="header-back two"></div>
+            </div>
+            <div class="carousel-item">
+                <div class="container">
+                    <div class="carousel-caption blank">
+                        <h1>Industria de Alimentos  <br /> y Bebidas .</h1>
+                        <p>Forma técnicos en procesos productivos de alimentos y bebidas, garantizando calidad, seguridad e innovación.</p>
+                        <p><a class="btn btn-lg btn-primary" href="#" role="button">CONTINUAR</a></p>
+                    </div>
+                </div>
+                <!-- Set background for slide in css -->
+                <div class="header-back three"></div>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#inSlider" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#inSlider" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+
+
+    <section id="features" class="container services">
+        <div class="row">
+            <div class="col-sm-3">
+                <h2>Formación Tecnológica</h2>
+                <p>En Desarrollo de Sistemas de Información te capacitamos para crear soluciones digitales innovadoras y competitivas.</p>
+                <p><a class="navy-link" href="#" role="button">Details &raquo;</a></p>
+            </div>
+            <div class="col-sm-3">
+                <h2>Prácticas en Salud</h2>
+                <p>En Enfermería Técnica recibirás formación integral con práctica hospitalaria y orientación humana.</p>
+                <p><a class="navy-link" href="#" role="button">Details &raquo;</a></p>
+            </div>
+            <div class="col-sm-3">
+                <h2>Industria Alimentaria</h2>
+                <p>En Alimentos y Bebidas aprenderás procesos industriales, control de calidad y gestión gastronómica.</p>
+                <p><a class="navy-link" href="#" role="button">Details &raquo;</a></p>
+            </div>
+            <div class="col-sm-3">
+                <h2>Empleabilidad</h2>
+                <p>Convenios estratégicos con empresas e instituciones garantizan mayores oportunidades laborales.</p>
+                <p><a class="navy-link" href="#" role="button">Details &raquo;</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container features">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <div class="navy-line"></div>
+                <h1>
+                    Más de 40 años formando profesionales<br /> <span class="navy"> con docentes especializados e infraestructura moderna</span>
+                </h1>
+                <p>Y un enfoque práctico que conecta la teoría con el mundo laboral </p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3 text-center wow fadeInLeft">
+                <div>
+                    <i class="fa fa-mobile features-icon"></i>
+                    <h2>Plan Curricular Actualizado</h2>
+                    <p>Contenidos alineados al mercado laboral, integrando competencias técnicas y valores éticos.</p>
+                </div>
+                <div class="m-t-lg">
+                    <i class="fa fa-bar-chart features-icon"></i>
+                    <h2>Docentes Especializados</h2>
+                    <p>Profesionales con maestrías y experiencia en el sector productivo y de servicios.</p>
+                </div>
+            </div>
+            <div class="col-md-6 text-center  wow zoomIn">
+                <img src="~/Images/landing/perspective.png" alt="dashboard" class="img-fluid">
+            </div>
+            <div class="col-md-3 text-center wow fadeInRight">
+                <div>
+                    <i class="fa fa-envelope features-icon"></i>
+                    <h2>Infraestructura Moderna</h2>
+                    <p>Ambientes equipados con laboratorios, bibliotecas y tecnología de vanguardia que favorecen un aprendizaje práctico y dinámico.</p>
+                </div>
+                <div class="m-t-lg">
+                    <i class="fa fa-google features-icon"></i>
+                    <h2>Alta Empleabilidad</h2>
+                    <p>Carreras con gran demanda en el mercado laboral, asegurando mejores oportunidades de inserción profesional para nuestros egresados.</p>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <div class="navy-line"></div>
+                <h1>Disponible 24/7</h1>
+                <p>Nuestra plataforma es tu laboratorio digital </p>
+            </div>
+        </div>
+        <div class="row features-block">
+            <div class="col-lg-6 features-text wow fadeInLeft">
+                <small>Plataforma</small>
+                <h2>Descubre las grandes ventajas de nuestra plataforma educativa </h2>
+                <p>En el Instituto Manuel Arévalo Cáceres, tu aprendizaje está a un clic de distancia. Nuestra plataforma educativa es el corazón de nuestro sistema, diseñada para ofrecerte una experiencia de estudio flexible, interactiva y de vanguardia.</p>
+                <a href="" class="btn btn-primary">Continuar</a>
+            </div>
+            <div class="col-lg-6 text-right wow fadeInRight">
+                <img src="~/Images/landing/dashboard.png" alt="dashboard" class="img-fluid float-right">
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="gray-section team">
+        <div class="container">
+            <div class="row m-b-lg">
+                <div class="col-lg-12 text-center">
+                    <div class="navy-line"></div>
+                    <h1>Nuestra Plana Docente</h1>
+                    <p>Conoce a nuestros docentes altamente calificados, con experiencia académica y profesional en diversas áreas del conocimiento.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-4 wow fadeInLeft">
+                    <div class="team-member">
+                        <img src="~/Images/landing/avatar3.jpg" class="img-fluid rounded-circle img-small" alt="">
+                        <h4><span class="navy">Amelia</span> Smith</h4>
+                        <p>Especialista en desarrollo de software, con más de 10 años de experiencia en el sector académico y empresarial. </p>
+                        <ul class="list-inline social-icon">
+                            <li class="list-inline-item">
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="#"><i class="fa fa-linkedin"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-sm-4">
+                    <div class="team-member wow zoomIn">
+                        <img src="~/Images/landing/avatar1.jpg" class="img-fluid rounded-circle" alt="">
+                        <h4><span class="navy">John</span> Novak</h4>
+                        <p>Doctor en Ciencias Empresariales, conferencista internacional y consultor en gestión estratégica de negocios.</p>
+                        <ul class="list-inline social-icon">
+                            <li class="list-inline-item">
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="#"><i class="fa fa-linkedin"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-sm-4 wow fadeInRight">
+                    <div class="team-member">
+                        <img src="~/Images/landing/avatar2.jpg" class="img-fluid rounded-circle img-small" alt="">
+                        <h4><span class="navy">Peter</span> Johnson</h4>
+                        <p>Licenciado en Marketing Digital, con experiencia en campañas de posicionamiento y estrategias de comunicación.</p>
+                        <ul class="list-inline social-icon">
+                            <li class="list-inline-item">
+                                <a href="#"><i class="fa fa-twitter"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="#"><i class="fa fa-facebook"></i></a>
+                            </li>
+                            <li class="list-inline-item">
+                                <a href="#"><i class="fa fa-linkedin"></i></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12 text-center m-t-lg m-b-lg">
+                    <p>La plana docente está conformada por especialistas en sus respectivas áreas, que combinan la enseñanza teórica con la aplicación práctica, preparando a los estudiantes para enfrentar con éxito los retos del mundo laboral.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="navy-line"></div>
+                    <h1>Conoce nuestra moderna infraestructura</h1>
+                    <p>En el Instituto Manuel Arévalo Cáceres, creemos que un ambiente de aprendizaje avanzado es clave para tu éxito. Nuestras instalaciones están diseñadas para inspirar y preparar a los líderes del mañana. </p>
+                </div>
+            </div>
+            <div class="row features-block">
+                <div class="col-lg-3 features-text wow fadeInLeft">
+                    <small>INFRAESTRUCTURA</small>
+                    <h2>Aulas y Laboratorios Especializados </h2>
+                    <p>Nuestras aulas están equipadas con la última tecnología: proyectores multimedia y conexión a internet de alta velocidad que facilitan el aprendizaje dinámico. Además, contamos con laboratorios específicos para cada carrera, permitiéndote llevar la teoría a la práctica desde el primer día.</p>
+                    <a href="" class="btn btn-primary">Continuar</a>
+                </div>
+                <div class="col-lg-6 text-right m-t-n-lg wow zoomIn">
+                    <img src="~/Images/landing/iphone.jpg" class="img-fluid" alt="dashboard">
+                </div>
+                <div class="col-lg-3 features-text text-right wow fadeInRight">
+                    <small>INFRAESTRUCTURA</small>
+                    <h2>Áreas de Soporte y Conectividad </h2>
+                    <p>Más allá de las aulas, el instituto te ofrece espacios diseñados para complementar tu formación. Nuestra biblioteca cuenta con un amplio acervo físico y digital, dándote acceso a la información que necesitas para tus investigaciones. Las áreas comunes y espacios de estudio colaborativo te permiten trabajar en equipo y socializar, mientras disfrutas de una conectividad WiFi de alta velocidad en todo el campus.</p>
+                    <a href="" class="btn btn-primary">Continuar</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="timeline gray-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="navy-line"></div>
+                    <h1>Calendario de Admisión 2026</h1>
+                    <p>Prepárate para el examen, asegura tu vacante y empieza tu camino al éxito con nosotros. </p>
+                </div>
+            </div>
+            <div class="row features-block">
+
+                <div class="col-lg-12">
+                    <div id="vertical-timeline" class="vertical-container light-timeline center-orientation">
+                        <div class="vertical-timeline-block">
+                            <div class="vertical-timeline-icon navy-bg">
+                                <i class="fa fa-briefcase"></i>
+                            </div>
+
+                            <div class="vertical-timeline-content">
+                                <h2>Inicio de Inscripciones</h2>
+                                <p>
+                                    Regístrate en línea y completa tus datos para iniciar el proceso. Te guiaremos en cada paso para asegurar tu participación en el examen.
+                                </p>
+                                <a href="#" class="btn btn-xs btn-primary"> Continuar</a>
+                                <span class="vertical-date"> Today <br /> <small>Ene 10, 2026</small> </span>
+                            </div>
+                        </div>
+
+                        <div class="vertical-timeline-block">
+                            <div class="vertical-timeline-icon navy-bg">
+                                <i class="fa fa-file-text"></i>
+                            </div>
+
+                            <div class="vertical-timeline-content">
+                                <h2>Examen de Admisión</h2>
+                                <p>Mide tus conocimientos y asegura tu vacante. El examen evalúa las áreas clave para tu carrera, preparándote para el siguiente nivel.</p>
+                                <a href="#" class="btn btn-xs btn-primary"> Continuar</a>
+                                <span class="vertical-date"> Tomorrow <br /> <small>Feb 25, 2026</small> </span>
+                            </div>
+                        </div>
+
+                        <div class="vertical-timeline-block">
+                            <div class="vertical-timeline-icon navy-bg">
+                                <i class="fa fa-cogs"></i>
+                            </div>
+
+                            <div class="vertical-timeline-content">
+                                <h2>Inicio de Clases</h2>
+                                <p>¡Comienza tu preparación! Conoce a tus docentes y compañeros en el camino hacia el éxito académico y tu ingreso al Instituto. </p>
+                                <a href="#" class="btn btn-xs btn-primary"> Continuar</a>
+                                <span class="vertical-date"> Monday <br /> <small>Mar 20, 2026</small> </span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section id="testimonials" class="navy-section testimonials" style="margin-top: 0">
+
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center wow zoomIn">
+                    <i class="fa fa-comment big-icon"></i>
+                    <h1>
+                        Lo que dicen nuestros egresados
+                    </h1>
+                    <div class="testimonials-text">
+                        <i>"La experiencia en el Instituto Manuel Arévalo Cáceres superó todas mis expectativas. No solo adquirí conocimientos técnicos de vanguardia, sino que desarrollé una mentalidad orientada a la resolución de problemas que me abrió las puertas al mundo laboral. La calidad de los docentes y la infraestructura me prepararon para triunfar en un sector tan competitivo."</i>
+                    </div>
+                    <small>
+                        <strong>12.02.2024 - Carlos Ruiz, Egresado de Desarrollo de Sistemas de Información</strong>
+                    </small>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="comments gray-section" style="margin-top: 0">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="navy-line"></div>
+                    <h1>Historias de éxito que inspiran</h1>
+                    <p>Conoce el impacto de nuestra formación en la vida profesional de nuestros estudiantes. </p>
+                </div>
+            </div>
+            <div class="row features-block">
+                <div class="col-lg-4">
+                    <div class="bubble">
+                        "La formación práctica y el enfoque en tecnologías actuales me dieron una ventaja enorme. Al salir, ya estaba listo para el mercado laboral y conseguí un excelente puesto de trabajo en una empresa de desarrollo aquí en Lima."
+                    </div>
+                    <div class="comments-avatar">
+                        <a href="" class="float-left">
+                            <img alt="image" src="~/Images/landing/avatar3.jpg">
+                        </a>
+                        <div class="media-body">
+                            <div class="commens-name">
+                                Carlos Ruiz
+                            </div>
+                            <small class="text-muted">Desarrollador Junior en Tech Solutions</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="bubble">
+                        "La calidad de los docentes y las prácticas en hospitales me prepararon no solo profesionalmente, sino también humanamente. Hoy trabajo en el Hospital Regional de SMP y pongo en práctica todo lo que aprendí, con dedicación y empatía."
+                    </div>
+                    <div class="comments-avatar">
+                        <a href="" class="float-left">
+                            <img alt="image" src="~/Images/landing/avatar1.jpg">
+                        </a>
+                        <div class="media-body">
+                            <div class="commens-name">
+                                Andrea Torres
+                            </div>
+                            <small class="text-muted">Enfermera Técnica en Hospital Regional</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="bubble">
+                        "Gracias al conocimiento en seguridad alimentaria y gestión de producción, pude emprender mi propio negocio en el distrito. La carrera me dio las herramientas no solo para trabajar, sino para innovar en el sector de alimentos y bebidas."
+                    </div>
+                    <div class="comments-avatar">
+                        <a href="" class="float-left">
+                            <img alt="image" src="~/Images/landing/avatar2.jpg">
+                        </a>
+                        <div class="media-body">
+                            <div class="commens-name">
+                                Luis Poma
+                            </div>
+                            <small class="text-muted">Emprendedor en Gastronomía Local</small>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="navy-line"></div>
+                    <h1>Beneficios</h1>
+                    <p>Descubre por qué somos la mejor opción para tu futuro profesional. </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-5 col-lg-offset-1 features-text">
+                    <small>BENEFICIOS</small>
+                    <h2>Carné de ½ pasaje </h2>
+                    <i class="fa fa-bar-chart big-icon float-right"></i>
+                    <p>Aprovecha este beneficio oficial para estudiantes de educación superior. Te permitirá obtener un descuento del 50% en el transporte público, ayudándote a reducir tus gastos diarios mientras te trasladas a la institución.</p>
+                </div>
+                <div class="col-lg-5 features-text">
+                    <small>BENEFICIOS</small>
+                    <h2>Título de Profesional Técnico a nombre de la nación. </h2>
+                    <i class="fa fa-bolt big-icon float-right"></i>
+                    <p>Obtén un título con valor oficial en todo el país, que respalda tu formación y te brinda mayores oportunidades laborales en el sector público y privado. Nuestro título te posiciona como un profesional calificado y reconocido a nivel nacional.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-5 col-lg-offset-1 features-text">
+                    <small>BENEFICIOS</small>
+                    <h2>Enseñanza gratuita (no se paga mensualidades). </h2>
+                    <i class="fa fa-clock-o big-icon float-right"></i>
+                    <p>Accede a una educación técnica de calidad sin la preocupación de las mensualidades. Esta ventaja te permite centrarte por completo en tu aprendizaje y desarrollo profesional, sin barreras económicas.</p>
+                </div>
+                <div class="col-lg-5 features-text">
+                    <small>BENEFICIOS</small>
+                    <h2>Seminario y conferencias para todas las especialidades </h2>
+                    <i class="fa fa-users big-icon float-right"></i>
+                    <p>Participa en eventos exclusivos que complementan tu formación, con expertos del sector que comparten sus conocimientos y experiencias. Estos espacios de actualización te mantendrán al día con las últimas tendencias de tu carrera.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="row m-b-lg">
+                <div class="col-lg-12 text-center">
+                    <div class="navy-line"></div>
+                    <h1>Nuestras Carreras</h1>
+                    <p>Elige tu camino hacia el éxito profesional y transfórmate en un técnico de excelencia en el Instituto Manuel Arévalo Cáceres.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 wow zoomIn">
+                    <ul class="pricing-plan list-unstyled">
+                        <li class="pricing-title">
+                            Desarrollo de Sistemas
+                        </li>
+                        <li class="pricing-desc">
+                            Crea soluciones tecnológicas innovadoras. Aprende a programar, gestionar bases de datos y desarrollar aplicaciones que resuelvan problemas reales.
+                        </li>
+                        <li class="pricing-price">
+                            <span>6</span> / Ciclos
+                        </li>
+                        <li>
+                            Desarrollo web y móvil
+                        </li>
+                        <li>
+                            Administración de bases de datos
+                        </li>
+                        <li>
+                            Análisis de sistemas
+                        </li>
+                        <li>
+                            Ciberseguridad
+                        </li>
+                        <li>
+                            Programación
+                        </li>
+                        <li>
+                            <a class="btn btn-primary btn-xs" href="#">Ver brochure</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 wow zoomIn">
+                    <ul class="pricing-plan list-unstyled selected">
+                        <li class="pricing-title">
+                            Enfermería Técnica
+                        </li>
+                        <li class="pricing-desc">
+                            Formación integral para el cuidado de la salud, con enfoque en la atención humanizada y las habilidades prácticas que el sector requiere.
+                        </li>
+                        <li class="pricing-price">
+                            <span>6</span> / Ciclos
+                        </li>
+                        <li>
+                            Atención directa al paciente
+                        </li>
+                        <li>
+                            Manejo de equipos de salud
+                        </li>
+                        <li>
+                            Primeros auxilios y emergencias
+                        </li>
+                        <li>
+                            Asistencia en procedimientos médicos
+                        </li>
+                        <li>
+                            Educación para la salud comunitaria
+                        </li>
+                        <li>
+                            <strong>Talleres practicos</strong>
+                        </li>
+                        <li class="plan-action">
+                            <a class="btn btn-primary btn-xs" href="#">Ver brochure</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 wow zoomIn">
+                    <ul class="pricing-plan list-unstyled">
+                        <li class="pricing-title">
+                            Industria de Alimentos y Bebidas
+                        </li>
+                        <li class="pricing-desc">
+                            Domina los procesos de producción, control de calidad y seguridad alimentaria para crear productos innovadores y saludables para el consumo.
+                        </li>
+                        <li class="pricing-price">
+                            <span>6</span> / ciclos
+                        </li>
+                        <li>
+                            Control de calidad (HACCP
+                        </li>
+                        <li>
+                            Procesos de producción industrial
+                        </li>
+                        <li>
+                            Gestión de la cadena de suministro
+                        </li>
+                        <li>
+                            Desarrollo de nuevos productos
+                        </li>
+                        <li>
+                            Manejo de equipos de laboratorio
+                        </li>
+                        <li>
+                            <a class="btn btn-primary btn-xs" href="#">Ver brochure</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row m-t-lg">
+                <div class="col-lg-12 text-center m-t-lg">
+                    <p>*El Instituto Manuel Arévalo Cáceres está comprometido con la excelencia académica y la formación integral de sus estudiantes <span class="navy">Ofreciendo un plan</span>  de estudios actualizado y de alta calidad para cada carrera.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="contact" class="gray-section contact">
+        <div class="container">
+            <div class="row m-b-lg">
+                <div class="col-lg-12 text-center">
+                    <div class="navy-line"></div>
+                    <h1>Contact Us</h1>
+                    <p>Donec sed odio dui. Etiam porta sem malesuada magna mollis euismod.</p>
+                </div>
+            </div>
+            <div class="row m-b-lg justify-content-center">
+                <div class="col-lg-3 col-lg-offset-3">
+                    <address>
+                        <strong><span class="navy">Company name, Inc.</span></strong><br />
+                        795 Folsom Ave, Suite 600<br />
+                        San Francisco, CA 94107<br />
+                        <abbr title="Phone">P:</abbr> (123) 456-7890
+                    </address>
+                </div>
+                <div class="col-lg-4">
+                    <p class="text-color">
+                        Consectetur adipisicing elit. Aut eaque, totam corporis laboriosam veritatis quis ad perspiciatis, totam corporis laboriosam veritatis, consectetur adipisicing elit quos non quis ad perspiciatis, totam corporis ea,
+                    </p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <a href="mailto:test@email.com" class="btn btn-primary">Send us mail</a>
+                    <p class="m-t-sm">
+                        Or follow us on social platform
+                    </p>
+                    <ul class="list-inline social-icon">
+                        <li class="list-inline-item">
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                        </li>
+                        <li class="list-inline-item">
+                            <a href="#"><i class="fa fa-linkedin"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12 text-center m-t-lg m-b-lg">
+                    <p><strong>&copy; 2015 Company Name</strong><br /> consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad perspiciatis, totam corporis ea, alias ut unde.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <environment names="Development">
+        <script src="~/lib/jquery/dist/jquery.js"></script>
+        <script src="~/lib/Popper/popper.min.js"></script>
+        <script src="~/lib/bootstrap/dist/js/bootstrap.js"></script>
+        <script src="~/lib/metisMenu/dist/jquery.metisMenu.js"></script>
+        <script src="~/lib/slimScroll/jquery.slimscroll.js"></script>
+        <script src="~/lib/pace/pace.js"></script>
+        <script src="~/lib/wow/wow.min.js"></script>
+        <script src="~/js/script.js" asp-append-version="true"></script>
+    </environment>
+    <environment names="Staging,Production">
+        <script src="~/lib/jquery/dist/jquery.min.js"></script>
+        <script src="~/lib/Popper/popper.min.js"></script>
+        <script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+        <script src="~/lib/metisMenu/dist/jquery.metisMenu.js"></script>
+        <script src="~/lib/pace/pace.min.js"></script>
+        <script src="~/lib/slimScroll/jquery.slimscroll.min.js"></script>
+        <script src="~/lib/wow/wow.min.js"></script>
+        <script src="~/js/script.min.js" asp-append-version="true"></script>
+    </environment>
+
+
+    <script>
+
+        $(document).ready(function () {
+
+            $('body').scrollspy({
+                target: '.navbar-fixed-top',
+                offset: 80
+            });
+
+            // Page scrolling feature
+            $('a.page-scroll').bind('click', function (event) {
+                var link = $(this);
+                $('html, body').stop().animate({
+                    scrollTop: $(link.attr('href')).offset().top - 50
+                }, 500);
+                event.preventDefault();
+                $('#navbar').collapse('hide');
+            });
+        });
+
+        var cbpAnimatedHeader = (function () {
+            var docElem = document.documentElement,
+                header = document.querySelector('.navbar-default'),
+                didScroll = false,
+                changeHeaderOn = 200;
+            function init() {
+                window.addEventListener('scroll', function (event) {
+                    if (!didScroll) {
+                        didScroll = true;
+                        setTimeout(scrollPage, 250);
+                    }
+                }, false);
+            }
+            function scrollPage() {
+                var sy = scrollY();
+                if (sy >= changeHeaderOn) {
+                    $(header).addClass('navbar-scroll')
+                }
+                else {
+                    $(header).removeClass('navbar-scroll')
+                }
+                didScroll = false;
+            }
+            function scrollY() {
+                return window.pageYOffset || docElem.scrollTop;
+            }
+            init();
+
+        })();
+
+        // Activate WOW.js plugin for animation on scrol
+        new WOW().init();
+
+    </script>
+
+</body>
+</html>

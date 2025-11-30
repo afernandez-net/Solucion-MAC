@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MAC.Entidad\MAC.Entidad.csproj" />
+    <ProjectReference Include="..\MAC.Persistencia\MAC.Persistencia.csproj" />
+  </ItemGroup>
+
+</Project>
